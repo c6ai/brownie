@@ -12,7 +12,7 @@ attrs==23.2.0
     #   pytest
 babel==2.14.0
     # via sphinx
-black==24.2.0
+black==26.3.1
     # via
     #   -c requirements.txt
     #   -r requirements-dev.in
@@ -28,7 +28,7 @@ certifi==2024.2.2
     # via
     #   -c requirements.txt
     #   requests
-cffi==1.16.0
+cffi==2.0.0
     # via cryptography
 chardet==5.2.0
     # via tox
@@ -47,7 +47,7 @@ coverage[toml]==7.4.3
     # via
     #   -r requirements-dev.in
     #   pytest-cov
-cryptography==42.0.5
+cryptography==46.0.5
     # via secretstorage
 distlib==0.3.8
     # via virtualenv
@@ -56,7 +56,7 @@ docutils==0.20.1
     #   readme-renderer
     #   sphinx
     #   sphinx-rtd-theme
-filelock==3.13.1
+filelock==3.20.3
     # via
     #   tox
     #   virtualenv
@@ -114,7 +114,7 @@ packaging==23.2
     #   pytest
     #   sphinx
     #   tox
-pathspec==0.12.1
+pathspec==1.0.4
     # via
     #   -c requirements.txt
     #   black
@@ -169,9 +169,13 @@ pytest-cov==4.1.0
     # via -r requirements-dev.in
 pytest-mock==3.12.0
     # via -r requirements-dev.in
+pytokens==0.4.1
+    # via
+    #   -c requirements.txt
+    #   black
 readme-renderer==42.0
     # via twine
-requests==2.31.0
+requests==2.32.4
     # via
     #   -c requirements.txt
     #   requests-toolbelt
@@ -221,7 +225,7 @@ urllib3==2.2.1
     #   -c requirements.txt
     #   requests
     #   twine
-virtualenv==20.25.1
+virtualenv==20.36.1
     # via tox
 wheel==0.42.0
     # via
